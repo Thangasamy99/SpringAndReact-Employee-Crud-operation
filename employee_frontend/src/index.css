@@ -1,0 +1,10 @@
+@import "tailwindcss";
+body{
+    background-image: url("./assets/5353146.jpg" );
+    background-size: cover;
+    background-position: center;
+   
+    
+    color: #ffff;
+    height: 100vh;
+}
